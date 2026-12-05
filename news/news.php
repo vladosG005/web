@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
   <h1>Последние новости</h1>
 
   <?php
-  if (!$errMsg) {
+  if ($errMsg) {
       echo '<pre>' . $errMsg . '</pre>';
   }
   ?>
