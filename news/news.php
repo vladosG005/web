@@ -43,7 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     <input type="submit" value="Добавить!">
   </form>
   <?php
-
+  require_once 'get_news.inc.php';
   ?>
 
  </body>
