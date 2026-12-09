@@ -66,12 +66,17 @@ class NewsDB implements INewsDB {
      * {@inheritDoc}
     */
 	function getNews() {
-        return $this->_db->exec("SELECT msgs.id as id, title,
-                                        category.name as category,
-                                        description, source, datetime
-			                     FROM msgs, category
-			                     WHERE category.id = msgs.category
-			                     ORDER BY msgs.id DESC");
+        $arr = [];
+        $result = $this->_db->query("SELECT msgs.id as id, title,
+                                            category.name as category,
+                                            description, source, datetime
+			                         FROM msgs, category
+			                         WHERE category.id = msgs.category
+			                         ORDER BY msgs.id DESC");
+        while ($row = $result->fetchArray()) {
+            $arr[] = $row;
+        }
+        return $arr;
     }
 	
 	function deleteNews($id) {
