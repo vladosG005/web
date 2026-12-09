@@ -73,7 +73,7 @@ class NewsDB implements INewsDB {
 			                         FROM msgs, category
 			                         WHERE category.id = msgs.category
 			                         ORDER BY msgs.id DESC");
-        while ($row = $result->fetchArray()) {
+        while ($row = $result->fetchArray(mode: SQLITE3_ASSOC)) {
             $arr[] = $row;
         }
         return $arr;
