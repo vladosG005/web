@@ -8,10 +8,12 @@ else {
     echo '<pre>Найдено новостей: ' . $newsCount . '</pre>';
     for ($i = 0; $i < $newsCount; $i++) {
         $new = $newsArr[$i];
-        echo '<h2>' . $new['title'] . '</h2>';
-        echo '<h3>' . $new['category'] . '</h3>';
-        echo '<p>' . $new['description'] . '</p>';
-        echo '<p>Источник: ' . $new['source'] . '</p>';
-        echo '<p>' . date('d.m.Y, G:i', $new['datetime']) . '</p>';
+        echo '<article>' .
+             '<h2>' . $new['title'] . '</h2>' .
+             '<span>' . $new['category'] . '</span>' .
+             '<p>' . $new['description'] . '</p>' .
+             '<span>Источник: <cite>' . $new['source'] . '</cite></span>' .
+             '<time>' . date('d.m.Y, G:i', $new['datetime']) . '</time>' .
+             '</article>';
     }
 }
