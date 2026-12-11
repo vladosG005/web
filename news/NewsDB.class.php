@@ -78,9 +78,12 @@ class NewsDB implements INewsDB {
         }
         return $arr;
     }
-	
-	function deleteNews($id) {
 
+	/**
+     * {@inheritDoc}
+    */
+	function deleteNews($id) {
+        return $this->_db->exec("DELETE FROM msgs WHERE msgs.id = $id");
     }
 
     /**

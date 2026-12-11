@@ -7,6 +7,9 @@ $errMsg = "";
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     require_once 'save_news.inc.php';
 }
+if (isset($_GET['id'])) {
+    require_once 'delete_news.inc.php';
+}
 ?>
 <!DOCTYPE html>
 <html lang="ru">
