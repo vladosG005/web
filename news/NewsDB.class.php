@@ -83,8 +83,7 @@ class NewsDB implements INewsDB {
      * {@inheritDoc}
     */
 	function deleteNews($id) {
-        echo $this->_db->exec("DELETE FROM msgs WHERE msgs.id = '$id'");
-        return false;
+        return $this->_db->exec("DELETE FROM msgs WHERE msgs.id = $id");
     }
 
     /**
