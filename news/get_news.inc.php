@@ -12,8 +12,8 @@ else {
              '<h2>' . $new['title'] . '</h2>' .
              '<span>' . $new['category'] . '</span>' .
              '<p>' . $new['description'] . '</p>' .
-             '<span>Источник: <cite>' . $new['source'] . '</cite></span> ' .
-             '<time>' . date('d.m.Y, G:i', $new['datetime']) . '</time>' .
+             '<span>Источник: <cite>' . $new['source'] . '</cite></span><br>' .
+             '<time>' . date('d.m.Y, G:i', $new['datetime']) . '</time><br>' .
              '<a href="?id=' . $new['id'] . '">Удалить</a>' .
              '</article>';
     }
