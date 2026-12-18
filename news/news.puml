@@ -1,0 +1,26 @@
+@startuml
+skinparam class {
+    BackgroundColor White
+    BorderColor #333
+    ArrowColor #333
+}
+
+class NewsDB {
+  + DB_NAME: string {readOnly}
+  - _db: SQLite3
+  # get_db(): SQLite3
+  + __construct()
+  + saveNews(title, category, description, source): boolean
+  + getNews(): array
+  + deleteNews(id): boolean
+  + __destruct()
+}
+
+interface INewsDB {
+  + saveNews(title, category, description, source): boolean
+  + getNews(): array
+  + deleteNews(id): boolean
+}
+
+INewsDB <|.. NewsDB
+@enduml

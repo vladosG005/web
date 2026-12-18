@@ -49,5 +49,9 @@ if (isset($_GET['id'])) {
   require_once 'get_news.inc.php';
   ?>
 
+  <h1>Диаграмма классов</h1>
+
+  <img src="news.svg" alt="Диаграмма классов">
+
  </body>
 </html>
